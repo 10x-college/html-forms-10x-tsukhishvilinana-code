@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Jovian Drift SOS</title>
+        <meta name="viewport"
+        content="width=device-width, initial-scale=1.0"> 
+         <link rel="stylesheet" href="./styles/styles.css">
+    </head>
+    <body>
+        <iframe id="bg-frame" src="./styles/effect.html"></iframe>
+        <form 
+        method="post"
+        action="#">
+        <fieldset>
+            <legend>Pilot Credentials</legend>
+            <label for="pilot-name">Pilot Name:</label>
+            <input id="pilot-name"  
+            type="text" 
+            name="pilot_name" 
+            required 
+            placeholder="Enter name">
+
+            <label for="Access-Code"> Access Code:</label>
+            <input id="Access-Code"
+            type="password"
+            name="access_code"
+            required>
+
+            <label for="Command-Email">Command Email:</label>
+            <input id="Command-Email"
+            type="email"
+            name="email"
+            required>
+        </fieldset>
+
+        <fieldset>
+            <label>Vessel Diagnostics</label>
+            <label for="Vessel-Diagnostics">Hull Damage (%):</label>
+            <input id="Vessel-Diagnostics"
+                type="number"
+                name="hull_damage"
+                required>
+            <label for="Emergency-Level">Emergency Level:
+                <select 
+                    name="Emergency Level" 
+                    id="Emergency-Level"
+                    required>
+                    <option value="Low">Low</option>
+                    <option value="Medium">Medium</option>
+                    <option value="High">High</option>
+                </select>
+            </label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Mission Log & Evidence</legend>
+            <label for="SOS-Message">SOS Message:</label>
+            <textarea 
+                id="SOS-Message"
+                name="SOS Message:"
+                required
+                rows="3">
+            </textarea>
+
+         <div>
+        <input type="checkbox"
+            id="Quarantine-agreement"
+            name="Quarantine agreement"
+            required>
+            <label for="Quarantine-agreement">I agree to the quarantine protocols</label>
+        </div>
+        <button type="submit"> INITIATE TRANSMISSION</button>
+        <button type="reset"> RESET SYSTEM</button>
+        </fieldset>     
+        </form>
+        <script src="./scripts/launch.js"></script>
+    </body>
+</html>
